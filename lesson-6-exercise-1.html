@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <script>
+        // 6a
+
+        const hour = 23;
+        let result = '';
+        const name = 'Sukanta';
+        if (hour >= 6 && hour <= 12){
+           result = `Good Morning! ${name}`;
+           console.log(result);
+        }
+        else if (hour >= 13 && hour <= 17){
+            result =`Good Afternoon ${name}`;
+            console.log(result);
+        }
+        else{
+            result =`Good Night ${name}!`;
+            console.log(result);
+        }
+
+        // 6d
+
+        const age = 23;
+        let discountResult = '';
+        const holiday = true;
+
+
+        if ((age >= 6 || age <= 65) && !holiday){ 
+            discountResult = 'Discount Available!';
+            console.log(discountResult);
+            alert(discountResult);
+        }
+        else{
+            discountResult = 'No discount';
+            console.log(discountResult);
+            alert(discountResult);
+        }
+        
+    
+
+
+        
+    </script>
+</body>
+</html>
